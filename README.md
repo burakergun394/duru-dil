@@ -1,0 +1,33 @@
+# DuruDil
+
+**Doğal anlatım, doğru Türkçe.**
+
+## DuruDil nedir?
+
+DuruDil, yapay zekâ ajanlarının Türkçe metinleri düzenlemesine yardımcı olmak için geliştirilecek bir açık kaynak projesidir. Claude, Codex, Gemini ve diğer ajanların kullanabileceği beceri, istem ve kural dosyalarından oluşması hedeflenir.
+
+## Neden DuruDil?
+
+Bir metin yazım kurallarına uygun olsa da kalıplaşmış ifadeler ve gereksiz tekrarlar yüzünden yapay duyulabilir. DuruDil, Türkçe metinleri hem anlatım hem de yazım açısından ele almayı amaçlar.
+
+## Projenin amacı
+
+- Yapay zekânın ürettiği Türkçe metinleri, insan eliyle yazılmış gibi doğal ve akıcı okunacak biçimde düzenlemek.
+- Türkçe metinleri Türk Dil Kurumunun (TDK) yazım ve noktalama kurallarına göre denetlemek ve düzeltmek.
+
+## Hedeflenen özellikler
+
+- Kalıplaşmış ifadeleri, gereksiz tekrarları ve anlatım akışını bozan cümleleri belirleyip düzeltme önermek.
+- Yazım ve noktalama hatalarını tespit etmek ve Türk Dil Kurumunun kurallarına uygun düzeltmeler sunmak.
+- Farklı yapay zekâ ajanlarında kullanılabilecek beceri, istem ve kural dosyaları hazırlamak.
+
+## Temel ilkeler
+
+- Metnin anlamını, bağlamını ve yazarın sesini korumak.
+- Gerektiği kadar müdahale etmek.
+- Yazım ve noktalama denetiminde Türk Dil Kurumunun kurallarını esas almak.
+- Modelden ve sağlayıcıdan bağımsız kalmak.
+
+## Proje durumu
+
+DuruDil başlangıç aşamasındadır. Beceri, istem ve kural dosyalarının geliştirilmesi planlanmaktadır.
