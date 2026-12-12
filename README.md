@@ -31,3 +31,7 @@ Bir metin yazım kurallarına uygun olsa da kalıplaşmış ifadeler ve gereksiz
 ## Proje durumu
 
 DuruDil başlangıç aşamasındadır. Beceri, istem ve kural dosyalarının geliştirilmesi planlanmaktadır. Hedef istemcilerde kurulum ve davranış henüz doğrulanmamıştır. [Mimari kararlar](docs/architecture.md) · [Proje anayasası](CONSTITUTION.md)
+
+## Lisans
+
+DuruDil’in özgün proje içeriği MIT lisanslıdır. Üçüncü taraf kaynaklar kendi lisans koşullarına tabidir. [MIT lisansı](LICENSE) · [Kaynak kataloğu](research/source-catalog.md)
