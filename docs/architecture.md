@@ -29,7 +29,7 @@ Kuralın asıl metni, ilgili becerinin referansındadır. Kayıt, sabit kural ki
 
 ## 4. Hedef depo yapısı
 
-Bu ağaç, ilerleyen aşamalardaki yerleşimi gösterir. Mevcut aşamanın çıktısı mimari kararı ve anayasadır.
+Bu ağaç ilk sürümün hedef yerleşimini gösterir. Ürün kapsamı ve geliştirme sırası, eşlik eden planlama belgelerinde kayıtlıdır. [Ürün spesifikasyonu](specification.md) · [Uygulama planı](implementation-plan.md) · [Görevler](tasks.md)
 
 ```text
 duru-dil/

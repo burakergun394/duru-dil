@@ -30,7 +30,7 @@ Bir metin yazım kurallarına uygun olsa da kalıplaşmış ifadeler ve gereksiz
 
 ## Proje durumu
 
-DuruDil başlangıç aşamasındadır. Beceri, istem ve kural dosyalarının geliştirilmesi planlanmaktadır. Hedef istemcilerde kurulum ve davranış henüz doğrulanmamıştır. [Mimari kararlar](docs/architecture.md) · [Proje anayasası](CONSTITUTION.md)
+Ürün kapsamı ve uygulama planı onaylandı. İlk geliştirme işleri düzenleme sözleşmesi ve kural standardıdır. Hedef istemcilerde kurulum, davranış ve kalite henüz sınanmadı. [Mimari kararlar](docs/architecture.md) · [Proje anayasası](CONSTITUTION.md) · [Ürün spesifikasyonu](docs/specification.md) · [Uygulama planı](docs/implementation-plan.md) · [Görevler](docs/tasks.md)
 
 ## Lisans
 
