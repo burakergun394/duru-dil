@@ -12,7 +12,7 @@ Bir metin yazım kurallarına uygun olsa da kalıplaşmış ifadeler ve gereksiz
 
 ## Projenin amacı
 
-- Yapay zekânın ürettiği Türkçe metinleri, insan eliyle yazılmış gibi doğal ve akıcı okunacak biçimde düzenlemek.
+- Var olan Türkçe metinleri, anlamı ve yazarın sesini koruyarak daha doğal ve akıcı hâle getirmek.
 - Türkçe metinleri Türk Dil Kurumunun (TDK) yazım ve noktalama kurallarına göre denetlemek ve düzeltmek.
 
 ## Hedeflenen özellikler
@@ -30,4 +30,4 @@ Bir metin yazım kurallarına uygun olsa da kalıplaşmış ifadeler ve gereksiz
 
 ## Proje durumu
 
-DuruDil başlangıç aşamasındadır. Beceri, istem ve kural dosyalarının geliştirilmesi planlanmaktadır.
+DuruDil başlangıç aşamasındadır. Beceri, istem ve kural dosyalarının geliştirilmesi planlanmaktadır. Hedef istemcilerde kurulum ve davranış henüz doğrulanmamıştır. [Mimari kararlar](docs/architecture.md) · [Proje anayasası](CONSTITUTION.md)
