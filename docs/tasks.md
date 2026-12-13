@@ -118,7 +118,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Temiz metin aynen döner. Açıklama isteğe bağlıdır. Belirsiz aktör veya aidiyet korunur. Otomatik tetikte salt üretim ve salt yazım isteği dışarıda kalır.
   - **Test ve doğrulama** Üst bilgi ve göreli yolları doğrula. KS-01, KS-07, KS-10, KS-11, KS-17 ve KS-20 koşularını geliştirici ortamında prova et.
 
-- [ ] **DD-12 — Sıralı birleşik kullanımı tanımla ve sına**
+- [x] **DD-12 — Sıralı birleşik kullanımı tanımla ve sına**
   - **Öncelik** P0.
   - **Açıklama** İki bağımsız çağrıyı mevcut sözleşme altında birleştir. İstek kipine göre denetim veya açık düzeltme uygula ve sonucu kaynakla karşılaştır.
   - **İzlenebilirlik** FR-02, FR-03, FR-05, FR-08, FR-10, FR-11, NFR-07 · Anayasa M3, M4, M5 · Mimari A1, A2, A6.
@@ -127,7 +127,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Humanizer, Proofreader ve özgün metinle son karşılaştırma ayrı gözlenir. Kullanıcı yalnız denetim isterse bulgular uygulanmaz. Birleşik akışta iki bağımsız beceri yeterlidir.
   - **Test ve doğrulama** KS-13 ve KS-21’de çağrıları, ara çıktıyı ve son farkı kaydet. KS-21’in denetim ve düzeltme kiplerini ayrı çalıştır. Temiz girdi, eksik adım ve yeni hata olup olmadığını ayrıca kontrol et.
 
-- [ ] **DD-13 — İki kipli sohbet istemini hazırla**
+- [x] **DD-13 — İki kipli sohbet istemini hazırla**
   - **Öncelik** P1.
   - **Açıklama** Dosya ve beceri erişimi olmayan sohbet için kopyalanabilir istem ve seçilen kiplerde geçerli olan doğrulanmış alt kümeyi hazırla.
   - **İzlenebilirlik** FR-02, FR-03, FR-05, FR-08, FR-10, FR-12, NFR-05, NFR-06, NFR-07 · Anayasa M2, M3, M4, M5 · Mimari A1, A2, A5.
