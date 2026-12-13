@@ -100,7 +100,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** ANL-005 tür ve yazar tercihine bağlıdır. Yöntem edilgeni, kibar rica, doğal devriklik ve teknik terime dokunmama örnekleri vardır. Akademik ve gündelik kontroller destek iddiasının sınırını korur.
   - **Test ve doğrulama** KS-01, KS-04, KS-05 ve KS-10’da hitap, yazar sesi ve teknik yapı korunmasını karşılaştır. Sosyal medya KS-09’u keşif olarak etiketle.
 
-- [ ] **DD-10 — durudil-proofread girişini oluştur**
+- [x] **DD-10 — durudil-proofread girişini oluştur**
   - **Öncelik** P0.
   - **Açıklama** Bağımsız Agent Skills girişinde denetim ve düzeltme kiplerini, tetik sınırını, ortak korumaları ve iki yerel referansın okunma koşulunu uygula.
   - **İzlenebilirlik** FR-01, FR-02, FR-03, FR-04, FR-10, FR-11, FR-13, NFR-01, NFR-02, NFR-04, NFR-05 · Anayasa M2, M3, M4, M5 · Mimari A1, A2, A3.
@@ -109,7 +109,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Giriş, klasör adıyla eşleşir. Kesin bulgu kural ve kaynağa bağlanır. Temiz metne hata eklenmez. Eksik referans ve üretim brifi durumları tanımlıdır.
   - **Test ve doğrulama** Üst bilgi ve göreli yolları doğrula. Denetim ve düzeltmeye ait KS-02, KS-04, KS-11 ve KS-14 koşularını geliştirici ortamında prova et.
 
-- [ ] **DD-11 — durudil-humanize girişini oluştur**
+- [x] **DD-11 — durudil-humanize girişini oluştur**
   - **Öncelik** P0.
   - **Açıklama** Bağımsız Agent Skills girişinde mevcut metinde küçük müdahale, tetik sınırı, ortak korumalar ve yerel referans seçimini tanımla.
   - **İzlenebilirlik** FR-01, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10, FR-11, FR-13, NFR-01, NFR-02, NFR-04, NFR-05 · Anayasa M1, M3, M4, M5 · Mimari A1, A2, A3.
