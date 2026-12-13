@@ -35,7 +35,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Standart yazım, bağlama bağlı dil bilgisi, editoryal tercih ve hipotez ayırt edilir. Kural kaydı normatif alt madde veya gerekçe, revizyon, tarih, izin, koşul, istisna ve vaka kimliğini gerektirir.
   - **Test ve doğrulama** Bir yazım ve bir editoryal kayıt taslağı üzerinde alanların yeterliliğini incele. Eksik hak, eksik kaynak ve çakışan kimlik örneklerinin etkinleşmediğini doğrula.
 
-- [ ] **DD-03 — Minimal yerleşimi ve ajan katkı talimatlarını oluştur**
+- [x] **DD-03 — Minimal yerleşimi ve ajan katkı talimatlarını oluştur**
   - **Öncelik** P0.
   - **Açıklama** Kök katkı talimatı ile iki istemci için ortak uyumluluk kaydı iskeletini kur. Beceri, istem ve vaka dizinleri ilk içerik görevinde açılır.
   - **İzlenebilirlik** NFR-01, NFR-02, NFR-05, NFR-08, NFR-09, NFR-10, NFR-12 · Anayasa M4, M5, M6, M7 · Mimari A2, A4, A5.
@@ -44,7 +44,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** AGENTS.md belge önceliğini, izinli dosya kapsamını, katkıda değişen kural ile sorun, gerekçe ve test kanıtı kaydını, kaynak haklarını, kapalı veri ayrımını ve kritik hata sürecini açıklar. Uyumluluk tablosu Codex CLI ve Claude Code için ayrı, henüz doğrulanmamış bölümler içerir.
   - **Test ve doğrulama** Mimari §4 ile ağaç ve talimatları karşılaştır. Bağlantıları ve tanımsız dosya sorumluluklarını kontrol et.
 
-- [ ] **DD-04 — İlk kural kaynaklarını ve kullanım haklarını doğrula**
+- [x] **DD-04 — İlk kural kaynaklarını ve kullanım haklarını doğrula**
   - **Öncelik** P0.
   - **Açıklama** TDK’nın ilk adaylarına madde düzeyinde dayanak, anlatım adaylarına Türkçe araştırma veya editoryal gerekçe ve örneklere izin kaydı bağla.
   - **İzlenebilirlik** FR-02, FR-04, FR-07, NFR-06, NFR-08 · Anayasa M1, M2, M5, M6 · Mimari A2, A3, A4.
@@ -53,7 +53,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Her etkin aday ilgili bağlantı, madde, eser/sürüm, kontrol tarihi ve hak kaydıyla izlenir. Doğrulanamayan aday beklemede kalır. Zorunlu ailede boşluk varsa kapsamı bakımcı çözer.
   - **Test ve doğrulama** TDK ek, noktalama ve birleşik kelime hükümlerini tek tek incele. Kılavuz metni, üçüncü taraf örneği veya veri kopyalanmışsa dağıtım iznini doğrula.
 
-- [ ] **DD-05 — Değerlendirme rubriğini ve vaka biçimini hazırla**
+- [x] **DD-05 — Değerlendirme rubriğini ve vaka biçimini hazırla**
   - **Öncelik** P0.
   - **Açıklama** Vaka, koşu ve sonuç kayıt biçimini belirle. Geliştirme ve bağımsız kabul protokollerini ayır. Mevcut araçlarla uygulanabilir ölçüm adımlarını yaz.
   - **İzlenebilirlik** FR-08, FR-10, NFR-07, NFR-08, NFR-11, NFR-12 · Anayasa M3, M5, M6, M7 · Mimari A4, A6.
