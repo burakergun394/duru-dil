@@ -17,7 +17,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
 
 ## 1. İlk uygulama temeli
 
-- [ ] **DD-01 — Metin düzenleme sözleşmesini yaz**
+- [x] **DD-01 — Metin düzenleme sözleşmesini yaz**
   - **Öncelik** P0.
   - **Açıklama** İstek kipleri, tek Türkçe metin, bölüm sınırı, bulgu konumu ve değişikliksiz iade davranışını tanımla. Ortak koruma metninin asıl sözleşmesini burada belirle.
   - **İzlenebilirlik** FR-01, FR-02, FR-03, FR-05, FR-06, FR-08, FR-09, FR-10, FR-11, FR-12, FR-13 · Anayasa M1, M2, M3, M4 · Mimari A1, A2, A3.
@@ -26,7 +26,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** Denetim/düzeltme ayrımı, özgün parça ve yinelenen konum gösterimi, Markdown ve teknik korumalar, kesilmiş girdi, belirsizlik ve kaynak dışı olgu sınırı örneklerle tanımlanır.
   - **Test ve doğrulama** KS-04, KS-11–KS-13, KS-16, KS-18, KS-19 ve KS-21 beklentilerini sözleşme üzerinden elle doğrula.
 
-- [ ] **DD-02 — Türkçe kural ve kaynak kayıt standardını yaz**
+- [x] **DD-02 — Türkçe kural ve kaynak kayıt standardını yaz**
   - **Öncelik** P0.
   - **Açıklama** Kalıcı kimlik, dayanak sınıfı, kanıt ve hak alanları, etkinleştirme koşulu, örnek tipi, çakışma ve sürümleme düzenini belirle.
   - **İzlenebilirlik** FR-04, FR-06, FR-07, NFR-05, NFR-06, NFR-08, NFR-09 · Anayasa M1, M2, M4, M6, M7 · Mimari A2, A4.
