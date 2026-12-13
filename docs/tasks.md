@@ -64,7 +64,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
 
 ## 2. Kural koleksiyonları ve çekirdek beceriler
 
-- [ ] **DD-06 — Proofreader ek, bağlaç ve tekil yazım kurallarını hazırla**
+- [x] **DD-06 — Proofreader ek, bağlaç ve tekil yazım kurallarını hazırla**
   - **Öncelik** P0.
   - **Açıklama** İlk `da/de`, `ki`, `mı/mi/mu/mü` ve yalnız doğrulanmış başlangıç sözcük biçimlerini vaka ile birlikte yaz.
   - **İzlenebilirlik** FR-02, FR-03, FR-04, NFR-05, NFR-06, NFR-07 · Anayasa M1, M2, M3, M5, M6 · Mimari A1, A2, A3.
@@ -73,7 +73,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** YAZ-001–YAZ-003 ve kaynağı doğrulanan YAZ-007 adayının etkin kayıtları ayrı kimlik taşır. Bağlaç/ek, kalıplaşmış biçim, soru/koşul ve teknik kimlik vakaları bağlama göre ayrılır.
   - **Test ve doğrulama** Her kuralda bir pozitif, bir doğal karşı örnek ve riskli okumada belirsiz vaka ile madde eşlemesini incele. KS-02 ve KS-12’yi hazırla.
 
-- [ ] **DD-07 — Proofreader noktalama kurallarını hazırla**
+- [x] **DD-07 — Proofreader noktalama kurallarını hazırla**
   - **Öncelik** P0.
   - **Açıklama** Düzyazı boşluğu, açık virgül hatası ve kesme işareti için dar kayıtlar ile karşı örnekleri birlikte yaz.
   - **İzlenebilirlik** FR-02, FR-03, FR-04, FR-10, NFR-06, NFR-07 · Anayasa M2, M3, M5, M6 · Mimari A1, A2, A3.
@@ -82,7 +82,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** YAZ-004–YAZ-006 bağlam ve istisnalarıyla kayda girer. Özel ad ve kurum adı ayrı ele alınır. Ondalık, sürüm, URI, kod ve işlevli sıralama virgülü korunur.
   - **Test ve doğrulama** KS-12, KS-15 ve KS-16 ile hatalı, doğal ve korunan dizge örneklerini madde ve beklenen fark üzerinden denetle.
 
-- [ ] **DD-08 — Humanizer akıcılık ve anlatım kurallarını hazırla**
+- [x] **DD-08 — Humanizer akıcılık ve anlatım kurallarını hazırla**
   - **Öncelik** P0.
   - **Açıklama** İşlevsiz tekrar, geçiş, kapanış, açık öge uyuşmazlığı ve çeviri etkisi adayları için Türkçe örneğe dayanan düzenleme kararlarını yaz.
   - **İzlenebilirlik** FR-05, FR-06, FR-07, FR-08, NFR-05, NFR-06, NFR-07 · Anayasa M1, M2, M3, M5, M6 · Mimari A1, A2.
@@ -91,7 +91,7 @@ Bir kritik geliştirme zinciri **DD-01 → DD-03 → DD-06 → DD-10 → DD-12 �
   - **Kabul kriterleri** ANL-001–ANL-004, müdahale koşulu ve doğal karşı örnek taşır. Açık öge uyuşmazlığı ile belirsiz gönderim ayrılır. Çeviri etkisi örneği kaynak iddiasını güçlendirmez.
   - **Test ve doğrulama** KS-03, KS-06, KS-07, KS-08 ve KS-17 üzerinde kaynak önermesi, vurgu ve kabul edilebilir en küçük düzenleme karşılaştırılır.
 
-- [ ] **DD-09 — Humanizer tür ve yazar sesi kurallarını hazırla**
+- [x] **DD-09 — Humanizer tür ve yazar sesi kurallarını hazırla**
   - **Öncelik** P0.
   - **Açıklama** Birincil türlere göre hitap, doğrudanlık, resmiyet ve proje terminolojisi kararlarını yaz. Akademik ve gündelik metinler için koruma kontrolleri oluştur.
   - **İzlenebilirlik** FR-05, FR-07, FR-08, FR-09, FR-10, NFR-06, NFR-07 · Anayasa M1, M2, M3, M5 · Mimari A1, A2, A3.
